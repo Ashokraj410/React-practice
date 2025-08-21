@@ -5,6 +5,8 @@ import Cart from './Component/State/Cart'
 import { UseEffectExam } from './Component/UseEffect/UseEffectExam'
 import Apimethod from './Component/Api-method/Apimethod'
 import Loginform from './Component/ref/Loginform'
+import UseMemoTask from './Component/Usememo/UseMemoTask'
+import UseCallBacktask from './Component/Usecallback/UseCallBacktask'
 
 function App() {
   return (
@@ -13,7 +15,9 @@ function App() {
     {/*<Cart/>*/}
     {/*<UseEffectExam/>*/}
     {/*<Apimethod/>*/}
-    <Loginform/>
+    {/*<Loginform/>*/}
+    {/*<UseMemoTask/>*/}
+    <UseCallBacktask/>
    </>
    )
 }
